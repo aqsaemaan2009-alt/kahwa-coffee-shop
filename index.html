@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kahwa - Coffee Shop</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<script>
+  function toggleMenu() {
+    document.querySelector("nav").classList.toggle("menu-open");
+  }
+</script>
+<body>
+
+<div class="container">
+<nav>
+  <div class="logo">Kah<span>wa</span></div>
+
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">
+    ☰
+  </button>
+
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+  </ul>
+
+  <a href="#menu" class="btn">Order Now</a>
+</nav>
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-text">
+    <h1>Start Your Day<br>With <em>Kahwa</em><br>Coffee</h1>
+    <p>Experience the rich aroma and smooth taste of freshly brewed coffee, made with love in every cup. Your perfect morning starts here.</p>
+    <a href="#menu" class="btn-light">Explore Menu →</a>
+    <div class="hero-stats">
+      <div><b>10k+</b><span>Happy Customers</span></div>
+      <div><b>50+</b><span>Coffee Varieties</span></div>
+      <div><b>5 Years</b><span>Of Excellence</span></div>
+    </div>
+  </div>
+  <div class="hero-img">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&q=80" alt="Kahwa Coffee">
+  </div>
+</div>
+</div>
+
+<!-- MENU -->
+<div class="container section" id="menu">
+  <div class="center">
+    <div class="eyebrow">Our Menu</div>
+    <h2>Explore Our Coffee</h2>
+    <p class="sub">Handcrafted with premium beans and fresh milk. Choose your favourite brew.</p>
+  </div>
+  <div class="menu-grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600&q=80" alt="Latte">
+      <h3>Latte</h3><p>Smooth espresso with steamed milk and a light foam layer.</p><div class="price">$4.50</div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600&q=80" alt="Macchiato">
+      <h3>Macchiato</h3><p>Bold espresso marked with a dollop of velvety milk foam.</p><div class="price">$4.50</div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=600&q=80" alt="Mocha">
+      <h3>Mocha</h3><p>Rich chocolate, espresso and steamed milk topped with cream.</p><div class="price">$4.50</div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=600&q=80" alt="Espresso">
+      <h3>Espresso</h3><p>Strong, intense and pure - the classic Italian shot.</p><div class="price">$4.50</div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?w=600&q=80" alt="Cappuccino">
+      <h3>Cappuccino</h3><p>Equal parts espresso, steamed milk and airy foam.</p><div class="price">$4.50</div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1553787499-6f9133860278?w=600&q=80" alt="Caramel Latte">
+      <h3>Caramel Latte</h3><p>Creamy latte with sweet caramel drizzle on top.</p><div class="price">$5.00</div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT US - BELOW MENU -->
+<div class="container section" id="about">
+  <div class="about">
+    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80" alt="About Kahwa">
+    <div class="about-text">
+      <div class="eyebrow">About Us</div>
+      <h2>We Make The Best Coffee In Town</h2>
+      <p>At Kahwa, we believe coffee is more than a drink - it's a moment. From carefully selected beans to the perfect brew, every cup is crafted to bring warmth to your day.</p>
+      <ul class="check">
+        <li>Freshly roasted premium beans</li>
+        <li>Cozy atmosphere for work & friends</li>
+        <li>Brewed fresh by expert baristas</li>
+      </ul>
+      <a href="#menu" class="btn">Read More</a>
+    </div>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<div class="container section" id="testimonials">
+  <div class="center">
+    <div class="eyebrow">Testimonials</div>
+    <h2>What Our Customers Say</h2>
+    <p class="sub">Real reviews from our lovely coffee lovers.</p>
+  </div>
+  <div class="testi-grid">
+    <div class="testi">
+      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80" alt="Sarah">
+      <div class="stars">★★★★★</div>
+      <p>"Best latte in town! The taste is so smooth and the place is so cozy. I come here every morning."</p>
+      <b>Sarah L.</b><small>Coffee Lover</small>
+    </div>
+    <div class="testi">
+      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80" alt="James">
+      <div class="stars">★★★★★</div>
+      <p>"Love the cozy vibe and service. My daily go-to for work and meetings. Highly recommended!"</p>
+      <b>James R.</b><small>Regular Customer</small>
+    </div>
+    <div class="testi">
+      <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" alt="Maya">
+      <div class="stars">★★★★★</div>
+      <p>"Perfect morning brew! Rich flavor and cozy spot, highly recommend the Caramel Latte."</p>
+      <b>Maya K.</b><small>Food Blogger</small>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="logo">Kah<span style="color:#e9c89a">wa</span></div>
+  <p>© 2026 Kahwa Coffee Shop. Brewed with love.</p>
+</footer>
+
+</body>
+</html>
